@@ -5,7 +5,7 @@ sidebar:
 
     # Profile information
     name: Anuj Sharma
-    tagline: Lead Research Engineer
+    tagline: Principal Applied Scientist
     avatar: profile_pic.jpeg  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
     # Sidebar links
@@ -31,36 +31,46 @@ sidebar:
 career-profile:
     title: Career Profile
     summary: |
-      Presently, I am working as a Member of Core Team, Member of Technical Staff in a Stealth AI Startup. I am building
-      an application using LLMs and agentic AI.
+      Throughout my career, I have worked on a wide range of topics starting with Robotics, Guidance, Navigation and Controls, 
+      to Deep Learning and Computer Vision, multimodal models (text, image, lidar, radar) for text and scene understanding 
+      and generation, foundation models for 3D scene perception and deploying multimodal perception models on autonomous 
+      driving car. I had the privilege of leading several technical projects and delivering them.
 
-      Previously, I worked at Mistral AI as a Research Engineer, and built tools to help speedup the research on Large
+      Presently, I am working as a Principal Applied Scientist at Microsoft on small multimodal models for text and image 
+      generation and understanding. 
+  
+      Earlier, I worked as a Member of Core Team, Member of Technical Staff in a Stealth AI Startup where I built
+      an application using LLMs and agentic AI and large scale evaluations.
+
+      Prior to that, I worked at Mistral AI as a Research Engineer, and built tools to help speedup the research on Large
       Language Models.
 
-      Earlier, I worked as Lead Research Engineer in Machine Learning and Computer Vision at
+      Before Mistral, I worked as Lead Research Engineer in Machine Learning and Computer Vision at
       <u><a href="https://five.ai/"><span style="color: brown; ">FiveAI</span></a></u>, an autonomous vehicle startup,
       acquired by <u><a href="https://www.bosch.com/"><span style="color: brown; ">Bosch</span></a></u> in 2022.
 
-      I have worked on building algorithms using deep learning for multimodal scene perception, focusing on object detection and
-      tracking, and have led several efforts on object detection in camera, lidar and radar and deployed models on FiveAI's
-      autonomous car's self-driving software stack and online cloud platform for offline testing and auto-labelling.
+      At FiveAI, I have worked on building algorithms using deep learning for multimodal scene perception, focusing on 
+      object detection and tracking, and have led several efforts on object detection in camera, lidar and radar and 
+      deployed models on FiveAI's autonomous car's self-driving software stack and online cloud platform for offline 
+      testing and auto-labelling.
 
-      I have worked on multimodal (camera + lidar) data generation for 3D object inpainting using stable diffusion. This work is published in
-      collaboration in CVPR 2025 Workshop.
+      I have worked on multimodal (camera + lidar) data generation for 3D object inpainting using stable diffusion. 
+      This work is published in CVPR 2025 Workshop.
 
       My (collaborative) work on multi-modality fusion for object detection using transformers got published at
       <u><a href="http://openaccess.thecvf.com/content/CVPR2024W/WAD/papers/Gunn_Lift-Attend-Splat_Birds-eye-view_Camera-lidar_Fusion_using_Transformers_CVPRW_2024_paper.pdf"><span style="color: blue; ">CVPR 2024 Workshop on Autonomous Driving (WAD)</span></a></u>,
-      and I have also led the project to extend this fusion model to utilize temporal information over a sequence of frames for detection and tracking.
+      and I have also led the project to extend this fusion model to utilize temporal information over a sequence of 
+      frames for detection and tracking.
 
       Additionally, I have been a part of the
       <u><a href="http://www.robots.ox.ac.uk/~tvg/"><span style="color: brown; ">Torr Vision Group, University of Oxford</span></a></u>
       for my Masters Thesis for a brief period in 2017.
 
-#      Before my Masters, I worked at ADRDE, India (2009-2016) as a Research Scientist to design and build
-#      Lighter-Than-Air systems. My work focussed on dynamic modeling and control of aerial vehicles.
+      Before my Masters, I worked at ADRDE, India (2009-2016) as a Research Scientist to design and build
+      Lighter-Than-Air systems. My work focussed on dynamic modeling and control of aerial vehicles.
 
-#      I had also developed the attitude control algorithm of a nano-satellite during my Bachelors studies in Aerospace
-#      Engineering at Indian Institute of Technology Kanpur (2005-2009). The satellite was successfully launched in 2011.
+      I had also developed the attitude control algorithm of a nano-satellite during my Bachelors studies in Aerospace
+      Engineering at Indian Institute of Technology Kanpur (2005-2009). The satellite was successfully launched in 2011.
 
 #      I was responsible (component owner) for object detection stack on FiveAI's autonomous car self-driving software,
 #      which played a significant role in the successful trials of FiveAI's car on the streets of London in 2019. I have
@@ -103,7 +113,7 @@ career-profile:
 #      Engineering at Indian Institute of Technology Kanpur (2005-2009). The satellite was successfully launched in 2011.
 
 research-interests:
-    title: Artifical Intelligence, Machine Learning, Computer Vision, Robotics, Foundation Models, Multimodal Generative AI
+    title: Artifical Intelligence, Deep Learning, Computer Vision, Robotics, Foundation Models, Multimodal Generative AI, World Models
 
 education:
     - degree: Masters Thesis
@@ -127,10 +137,17 @@ education:
           - Bullet
 
 new-experiences:
+    - company: Microsoft, Reading, UK
+      positions:
+        - role: Principal Applied Scientist
+          time: May 2026 - present
+      work:
+        - Working on Small Language and Vision Models for text and image generation
+
     - company: Stealth AI Startup, London, UK
       positions:
         - role: Member of Core Team, Member of Technical Staff
-          time: March 2025 - present
+          time: March 2025 - March 2026
       work:
         - Building application using LLMs and agentic AI
 
