@@ -143,13 +143,14 @@ new-experiences:
           time: May 2026 - present
       work:
         - Working on Small Language and Vision Models for text and image generation
+        - Currently, about to submit a couple of research papers
 
     - company: Stealth AI Startup, London, UK
       positions:
         - role: Member of Core Team, Member of Technical Staff
           time: March 2025 - March 2026
       work:
-        - Building application using LLMs and agentic AI
+        - Built application using LLMs and agentic AI
 
     - company: Mistral AI, London, UK
       link: "https://mistral.ai/"
